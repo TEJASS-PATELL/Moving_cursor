@@ -1,0 +1,29 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+html, body{
+    height: 100%;
+    width: 100%;
+    background-color: black;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+#div{
+    color: white ;
+    font-weight:  800px;
+    font-size: 10vw;
+}
+#cursore{
+    height: 20px;
+    width: 20px;
+    color: white;
+    background-color: white;
+    border-radius: 50%;
+    mix-blend-mode: difference;                                   /*!important*/
+    cursor: pointer;
+    position: absolute;
+}
