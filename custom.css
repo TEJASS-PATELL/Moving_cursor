@@ -25,7 +25,7 @@ html, body{
     color: white;
     background-color: white;
     border-radius: 50%;
-    mix-blend-mode: difference;                                   /*!important*/
+    mix-blend-mode: difference;                                   
     cursor: pointer;
     position: absolute;
 }
